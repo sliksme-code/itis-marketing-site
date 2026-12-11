@@ -46,6 +46,7 @@ export const services: NavItem[] = [
   { href: '/uslugi/tehpodderzhka-sajtov/', title: 'Техподдержка сайтов', price: 'от 25 000 ₽/мес', text: 'Мониторинг, обновления, безопасность и SEO-гигиена.' },
   { href: '/uslugi/geo-marketing/', title: 'Гео-маркетинг', price: 'от 10 000 ₽', text: 'Карты, гео-SEO филиалов, геореклама и отзывы — клиенты рядом с каждой точкой.' },
   { href: '/uslugi/marketingovyj-konsalting/', title: 'Консалтинг и аудит', price: 'по запросу', text: 'Аудит каналов, аналитики и обработки заявок, план роста на 90 дней.' },
+  { href: '/uslugi/audit-sajta/', title: 'Аудит сайта', price: 'от 40 000 ₽', text: 'Технические ошибки, индексация, контент и коммерческие факторы — отчёт с приоритетами P0–P2.' },
   { href: '/uslugi/aso-prodvizhenie/', title: 'ASO-продвижение', price: 'по запросу', text: 'Приложения в ТОП App Store, Google Play и RuStore по целевым запросам.' },
 ];
 
